@@ -1,0 +1,13 @@
+.task/
+.terraform/
+*.tfstate*
+*.tfplan*
+*.tfvars
+*.tfvars.json
+*_override.tf
+*_override.tf.json
+crash*.log
+.env
+.env.*
+*.key
+*.pem
